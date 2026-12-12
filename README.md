@@ -1,10 +1,10 @@
 # The Ninth Bell — a roguelike deckbuilder
 
-![competition](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/wasu-tenan/roguelike-deckbuilder-game/rank.svg)
-![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/wasu-tenan/roguelike-deckbuilder-game/reward.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/wasu-tenan/roguelike-deckbuilder-game/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/wasu-tenan/roguelike-deckbuilder-game/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
-Bounty: https://make.fun/bounties/best-roguelike-deckbuilder-game-20261212-1600
+Bounty: https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
 
 Wren Halloway, last bell-ringer of Saint Vesper, climbs the flooded belfry floor by
 floor. Sixteen floors of named rooms on a branching map — Flooded Nave, Pigeon Loft,
